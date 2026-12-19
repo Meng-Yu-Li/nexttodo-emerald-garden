@@ -1,0 +1,312 @@
+{
+  "name": {
+    "zh": "翡翠花园",
+    "en": "Emerald Garden"
+  },
+  "description": {
+    "zh": "繁花翡翠花园主题，鎏金藤蔓、层叠玫瑰与竖琴金铃",
+    "en": "An opulent emerald garden theme with gilded vines, layered ivory roses, butterflies and harp-bell chimes"
+  },
+  "author": {
+    "name": "Meng-Yu-Li"
+  },
+  "version": "1.1.0",
+  "api": "1.3",
+  "categories": [
+    "theme"
+  ],
+  "icon": "icon.svg",
+  "screens": [
+    "phone",
+    "computer"
+  ],
+  "themes": [
+    {
+      "id": "garden",
+      "name": {
+        "zh": "翡翠花园",
+        "en": "Emerald Garden"
+      },
+      "base": "paper",
+      "light": {
+        "surface": "#F6F7EF",
+        "surface-low": "#EFF3E7",
+        "surface-container": "#E6EEE0",
+        "surface-high": "#D8E6D2",
+        "group": "#FCFCF6",
+        "text": "#14261D",
+        "text-variant": "#40584B",
+        "outline": "#56705F",
+        "outline-variant": "#BFD2C0",
+        "warn": "#7A5A00",
+        "on-warn": "#FFFFFF",
+        "error": "#9E2F2F",
+        "error-container": "#F1DAD4",
+        "primary": "#1C6B4E",
+        "on-primary": "#FFFDF5",
+        "primary-container": "#CBE3CD",
+        "on-primary-container": "#0C2E20",
+        "selection": "#EFE3BF",
+        "on-selection": "#2B2410",
+        "inverse-surface": "#123B2E",
+        "on-inverse-surface": "#F8F5E8",
+        "inverse-primary": "#E7C97F",
+        "rail": "#BFD2C0",
+        "chart-1": "#1C6B4E",
+        "chart-2": "#2D6E78",
+        "chart-3": "#8A6414",
+        "chart-4": "#5B7A25",
+        "chart-5": "#7A4163",
+        "graph-ready": "#D8E8D1",
+        "graph-waiting": "#FCFCF6",
+        "graph-done": "#E6EEE0",
+        "graph-edge": "#56705F",
+        "font": "ZCOOL XiaoWei, Songti SC, STSong, Noto Serif SC, serif",
+        "title-font": "ZCOOL XiaoWei, Songti SC, STSong, Noto Serif SC, serif"
+      },
+      "dark": {
+        "surface": "#081711",
+        "surface-low": "#0C1E17",
+        "surface-container": "#12291F",
+        "surface-high": "#1B382B",
+        "group": "#0E2119",
+        "text": "#F7F3E6",
+        "text-variant": "#CFD8C2",
+        "outline": "#8FA793",
+        "outline-variant": "#355142",
+        "warn": "#EFC978",
+        "on-warn": "#3D2C00",
+        "error": "#F2A091",
+        "error-container": "#5B211C",
+        "primary": "#E8C67E",
+        "on-primary": "#2E2200",
+        "primary-container": "#3A3A20",
+        "on-primary-container": "#F6E4B4",
+        "selection": "#3E3A20",
+        "on-selection": "#FBF2D8",
+        "inverse-surface": "#EDE9DA",
+        "on-inverse-surface": "#13231A",
+        "inverse-primary": "#1C6B4E",
+        "rail": "#355142",
+        "chart-1": "#E8C67E",
+        "chart-2": "#7FD3A8",
+        "chart-3": "#7FC8E0",
+        "chart-4": "#D7A8E8",
+        "chart-5": "#F2B18E",
+        "graph-ready": "#234A36",
+        "graph-waiting": "#0E2119",
+        "graph-done": "#163024",
+        "graph-edge": "#8FA793",
+        "font": "ZCOOL XiaoWei, Songti SC, STSong, Noto Serif SC, serif",
+        "title-font": "ZCOOL XiaoWei, Songti SC, STSong, Noto Serif SC, serif"
+      },
+      "images": {
+        "light": "images/bg_light.webp",
+        "dark": "images/bg_dark.webp"
+      },
+      "fonts": [
+        {
+          "family": "ZCOOL XiaoWei",
+          "file": "fonts/zcool-xiaowei.woff2",
+          "weight": 400,
+          "style": "normal"
+        }
+      ],
+      "folders": {
+        "red": "#B3485A",
+        "orange": "#C97A3A",
+        "amber": "#B58B32",
+        "yellow": "#C9A23F",
+        "lime": "#7FA04A",
+        "green": "#2F7D5C",
+        "teal": "#257F7A",
+        "cyan": "#3B8E9E",
+        "blue": "#3F6E9E",
+        "indigo": "#4E5C96",
+        "purple": "#7A4E86",
+        "pink": "#C4688E",
+        "brown": "#8B6A46",
+        "gray": "#7E847A"
+      },
+      "style": {
+        "radius": {
+          "card": 18,
+          "control": 12,
+          "dialog": 24
+        },
+        "cards": "inset",
+        "edge": "shadow",
+        "shadow": {
+          "x": 0,
+          "y": 7,
+          "blur": 24,
+          "opacity": 18
+        },
+        "separators": "inset",
+        "controls": "glass",
+        "title": {
+          "weight": 600,
+          "tracking": 5
+        },
+        "icons": "regular",
+        "rows": {
+          "look": "cards",
+          "density": "standard",
+          "done": "both"
+        },
+        "checkbox": {
+          "shape": "rounded",
+          "stroke": 2,
+          "mark": "check"
+        },
+        "bar": {
+          "look": "floating",
+          "marker": "pill"
+        },
+        "panels": "floating",
+        "buttons": "filled",
+        "inputs": "outlined",
+        "today": "circle",
+        "graph": {
+          "radius": 14,
+          "edges": "curved",
+          "width": 2
+        },
+        "badges": "tonal",
+        "text": {
+          "weight": 400,
+          "leading": "relaxed"
+        },
+        "motion": {
+          "look": "glass",
+          "speed": 108
+        },
+        "done": "burst"
+      },
+      "icons": {
+        "next": "icons/next.svg",
+        "calendar": "icons/calendar.svg",
+        "folder": "icons/folder.svg",
+        "plugins": "icons/plugins.svg",
+        "settings": "icons/settings.svg",
+        "add": "icons/add.svg",
+        "search": "icons/search.svg",
+        "more": "icons/more.svg",
+        "filter": "icons/filter.svg",
+        "list": "icons/list.svg",
+        "graph": "icons/graph.svg",
+        "done": "icons/done.svg",
+        "back": "icons/back.svg",
+        "close": "icons/close.svg",
+        "delete": "icons/delete.svg",
+        "undo": "icons/undo.svg",
+        "reminder": "icons/reminder.svg",
+        "repeat": "icons/repeat.svg",
+        "due": "icons/due.svg",
+        "start": "icons/start.svg",
+        "tag": "icons/tag.svg",
+        "attachment": "icons/attachment.svg",
+        "people": "icons/people.svg"
+      },
+      "empty": {
+        "light": "images/empty_light.webp",
+        "dark": "images/empty_dark.webp"
+      },
+      "header": {
+        "light": "images/header_light.webp",
+        "dark": "images/header_dark.webp"
+      },
+      "sounds": {
+        "done": "sounds/done.wav",
+        "unlock": "sounds/unlock.wav",
+        "clear": "sounds/clear.wav"
+      },
+      "options": [
+        {
+          "id": "palette",
+          "name": {
+            "zh": "花色",
+            "en": "Floral palette"
+          },
+          "choices": [
+            {
+              "id": "emerald",
+              "name": {
+                "zh": "翡翠鎏金",
+                "en": "Emerald & Gold"
+              }
+            },
+            {
+              "id": "wisteria",
+              "name": {
+                "zh": "紫藤鎏金",
+                "en": "Wisteria & Gold"
+              },
+              "light": {
+                "surface": "#F7F5FA",
+                "surface-low": "#F1EDF6",
+                "surface-container": "#E9E2F0",
+                "surface-high": "#DCD2E6",
+                "group": "#FCFAFD",
+                "text": "#231C2D",
+                "text-variant": "#534762",
+                "outline": "#6B5D7C",
+                "outline-variant": "#C9BCD6",
+                "primary": "#5A3F86",
+                "on-primary": "#FFFFFF",
+                "primary-container": "#DCD0EC",
+                "on-primary-container": "#2A174A",
+                "selection": "#EBDFC8",
+                "on-selection": "#332814",
+                "inverse-surface": "#2A2140",
+                "on-inverse-surface": "#F8F3FF",
+                "inverse-primary": "#D4B9F0",
+                "rail": "#C9BCD6",
+                "chart-1": "#5A3F86",
+                "chart-2": "#2D6E78",
+                "chart-3": "#8A6414",
+                "chart-4": "#5B7A25",
+                "chart-5": "#A44A6B",
+                "graph-ready": "#DCD0EC",
+                "graph-waiting": "#FCFAFD",
+                "graph-done": "#EDE6F1",
+                "graph-edge": "#6B5D7C"
+              },
+              "dark": {
+                "surface": "#0E0B18",
+                "surface-low": "#141021",
+                "surface-container": "#1C172C",
+                "surface-high": "#28213D",
+                "group": "#161225",
+                "text": "#F4EFFA",
+                "text-variant": "#C9BEDB",
+                "outline": "#9787B0",
+                "outline-variant": "#42355B",
+                "primary": "#D6B6F5",
+                "on-primary": "#32184F",
+                "primary-container": "#432B66",
+                "on-primary-container": "#EDD9FF",
+                "selection": "#3E3354",
+                "on-selection": "#F8F2FF",
+                "inverse-surface": "#EFE8F7",
+                "on-inverse-surface": "#1D152B",
+                "inverse-primary": "#5A3F86",
+                "rail": "#42355B",
+                "chart-1": "#D6B6F5",
+                "chart-2": "#7FD3A8",
+                "chart-3": "#E8C67E",
+                "chart-4": "#7FC8E0",
+                "chart-5": "#F2B18E",
+                "graph-ready": "#432B66",
+                "graph-waiting": "#161225",
+                "graph-done": "#201A32",
+                "graph-edge": "#9787B0"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "screenshots": []
+}

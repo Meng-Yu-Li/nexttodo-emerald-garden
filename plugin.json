@@ -4,14 +4,14 @@
     "en": "Emerald Garden"
   },
   "description": {
-    "zh": "繁花翡翠花园主题，鎏金藤蔓、层叠玫瑰与竖琴金铃",
-    "en": "An opulent emerald garden theme with gilded vines, layered ivory roses, butterflies and harp-bell chimes"
+    "zh": "白玫瑰与金藤环绕待办，翡翠、紫藤、玫瑰三套昼夜花园，伴以竖琴金铃",
+    "en": "Ivory roses and gilded vines in three day and night gardens, with harp and bell chimes"
   },
   "author": {
     "name": "Meng-Yu-Li"
   },
-  "version": "1.1.0",
-  "api": "1.3",
+  "version": "1.2.3",
+  "api": "1.7",
   "categories": [
     "theme"
   ],
@@ -130,23 +130,23 @@
       },
       "style": {
         "radius": {
-          "card": 18,
-          "control": 12,
-          "dialog": 24
+          "card": 20,
+          "control": 14,
+          "dialog": 28
         },
         "cards": "inset",
         "edge": "shadow",
         "shadow": {
           "x": 0,
-          "y": 7,
-          "blur": 24,
-          "opacity": 18
+          "y": 4,
+          "blur": 18,
+          "opacity": 12
         },
         "separators": "inset",
         "controls": "glass",
         "title": {
           "weight": 600,
-          "tracking": 5
+          "tracking": 3
         },
         "icons": "regular",
         "rows": {
@@ -155,7 +155,7 @@
           "done": "both"
         },
         "checkbox": {
-          "shape": "rounded",
+          "shape": "circle",
           "stroke": 2,
           "mark": "check"
         },
@@ -179,7 +179,7 @@
         },
         "motion": {
           "look": "glass",
-          "speed": 108
+          "speed": 100
         },
         "done": "burst"
       },
@@ -206,7 +206,8 @@
         "start": "icons/start.svg",
         "tag": "icons/tag.svg",
         "attachment": "icons/attachment.svg",
-        "people": "icons/people.svg"
+        "people": "icons/people.svg",
+        "from": "icons/from.svg"
       },
       "empty": {
         "light": "images/empty_light.webp",
@@ -242,6 +243,10 @@
                 "zh": "紫藤鎏金",
                 "en": "Wisteria & Gold"
               },
+              "images": {
+                "light": "images/wisteria_light.webp",
+                "dark": "images/wisteria_dark.webp"
+              },
               "light": {
                 "surface": "#F7F5FA",
                 "surface-low": "#F1EDF6",
@@ -263,9 +268,6 @@
                 "inverse-primary": "#D4B9F0",
                 "rail": "#C9BCD6",
                 "chart-1": "#5A3F86",
-                "chart-2": "#2D6E78",
-                "chart-3": "#8A6414",
-                "chart-4": "#5B7A25",
                 "chart-5": "#A44A6B",
                 "graph-ready": "#DCD0EC",
                 "graph-waiting": "#FCFAFD",
@@ -293,14 +295,202 @@
                 "inverse-primary": "#5A3F86",
                 "rail": "#42355B",
                 "chart-1": "#D6B6F5",
-                "chart-2": "#7FD3A8",
                 "chart-3": "#E8C67E",
                 "chart-4": "#7FC8E0",
-                "chart-5": "#F2B18E",
                 "graph-ready": "#432B66",
                 "graph-waiting": "#161225",
                 "graph-done": "#201A32",
                 "graph-edge": "#9787B0"
+              }
+            },
+            {
+              "id": "rose",
+              "name": {
+                "zh": "玫瑰鎏金",
+                "en": "Rose & Gold"
+              },
+              "images": {
+                "light": "images/rose_light.webp",
+                "dark": "images/rose_dark.webp"
+              },
+              "light": {
+                "surface": "#FCF6F4",
+                "surface-low": "#F8EFEC",
+                "surface-container": "#F3E5E3",
+                "surface-high": "#EBD7D6",
+                "group": "#FFFBFA",
+                "text": "#30191F",
+                "text-variant": "#67464E",
+                "outline": "#805D65",
+                "outline-variant": "#DBC1C2",
+                "primary": "#913954",
+                "on-primary": "#FFFFFF",
+                "primary-container": "#F7D6DD",
+                "on-primary-container": "#471025",
+                "selection": "#F1E1BD",
+                "on-selection": "#34230D",
+                "inverse-surface": "#421E2C",
+                "on-inverse-surface": "#FFF6F1",
+                "inverse-primary": "#F2A8B9",
+                "rail": "#DBC1C2",
+                "graph-ready": "#F7D6DD",
+                "graph-waiting": "#FFFBFA",
+                "graph-done": "#F3E5E3",
+                "graph-edge": "#805D65"
+              },
+              "dark": {
+                "surface": "#1C1016",
+                "surface-low": "#24141C",
+                "surface-container": "#301D25",
+                "surface-high": "#402732",
+                "group": "#291820",
+                "text": "#FFF1EC",
+                "text-variant": "#E4C8CB",
+                "outline": "#BA929D",
+                "outline-variant": "#63424E",
+                "primary": "#F5ACC1",
+                "on-primary": "#48172B",
+                "primary-container": "#63283D",
+                "on-primary-container": "#FFDEE7",
+                "selection": "#503B25",
+                "on-selection": "#FFF0D7",
+                "inverse-surface": "#F8E4E3",
+                "on-inverse-surface": "#321C24",
+                "inverse-primary": "#913954",
+                "rail": "#63424E",
+                "graph-ready": "#532837",
+                "graph-waiting": "#291820",
+                "graph-done": "#37202B",
+                "graph-edge": "#BA929D"
+              }
+            }
+          ]
+        },
+        {
+          "id": "rows",
+          "name": {
+            "zh": "事项布局",
+            "en": "Task layout"
+          },
+          "choices": [
+            {
+              "id": "cards",
+              "name": {
+                "zh": "花笺卡片",
+                "en": "Petal cards"
+              }
+            },
+            {
+              "id": "list",
+              "name": {
+                "zh": "紧凑清单",
+                "en": "Compact list"
+              },
+              "style": {
+                "rows": {
+                  "look": "list",
+                  "density": "compact"
+                }
+              }
+            },
+            {
+              "id": "airy",
+              "name": {
+                "zh": "舒展卡片",
+                "en": "Spacious cards"
+              },
+              "style": {
+                "rows": {
+                  "look": "cards",
+                  "density": "relaxed"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "check",
+          "name": {
+            "zh": "勾选样式",
+            "en": "Checkbox"
+          },
+          "choices": [
+            {
+              "id": "pearl",
+              "name": {
+                "zh": "珍珠圆环",
+                "en": "Pearl ring"
+              }
+            },
+            {
+              "id": "tile",
+              "name": {
+                "zh": "圆角方框",
+                "en": "Rounded square"
+              },
+              "style": {
+                "checkbox": {
+                  "shape": "rounded"
+                }
+              }
+            },
+            {
+              "id": "seed",
+              "name": {
+                "zh": "实心花籽",
+                "en": "Filled seed"
+              },
+              "style": {
+                "checkbox": {
+                  "shape": "circle",
+                  "mark": "fill"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "effect",
+          "name": {
+            "zh": "完成动效",
+            "en": "Done effect"
+          },
+          "choices": [
+            {
+              "id": "burst",
+              "name": {
+                "zh": "花粉散落",
+                "en": "Pollen burst"
+              }
+            },
+            {
+              "id": "ink",
+              "name": {
+                "zh": "一笔勾勒",
+                "en": "Draw tick"
+              },
+              "style": {
+                "done": "ink"
+              }
+            },
+            {
+              "id": "pop",
+              "name": {
+                "zh": "轻弹",
+                "en": "Soft pop"
+              },
+              "style": {
+                "done": "pop"
+              }
+            },
+            {
+              "id": "none",
+              "name": {
+                "zh": "无动效",
+                "en": "None"
+              },
+              "style": {
+                "done": "none"
               }
             }
           ]
@@ -308,5 +498,9 @@
       ]
     }
   ],
-  "screenshots": []
+  "screenshots": [
+    "screenshots/promo-emerald.jpg",
+    "screenshots/promo-wisteria.jpg",
+    "screenshots/promo-rose.jpg"
+  ]
 }
